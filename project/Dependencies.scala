@@ -5,11 +5,11 @@ object Dependencies {
   object Versions {
     val circeV         = "0.14.17"
     val kamonV         = "2.7.7"
-    val logbackV       = "1.6.6"
+    val logbackV       = "1.6.8"
     val openTelemetryV = "1.68.0"
     val reactivemongoV = "1.1.0-RC22"
     val scalaJavaTimeV = "2.11.0"
-    val sttpV          = "4.1.1"
+    val sttpV          = "4.1.3"
     val tapirV         = "1.14.1"
     val zioV           = "2.1.27"
     val zioConfigV     = "4.1.2"
@@ -24,8 +24,8 @@ object Dependencies {
     val circeGeneric                     = "io.circe"                      %% "circe-generic"                          % circeV
     val circeParser                      = "io.circe"                      %% "circe-parser"                           % circeV
     val http4sBlazeServer                = "org.http4s"                    %% "http4s-blaze-server"                    % "0.23.18"
-    val http4sDsl                        = "org.http4s"                    %% "http4s-dsl"                             % "0.23.38"
-    val http4sServer                     = "org.http4s"                    %% "http4s-server"                          % "0.23.38"
+    val http4sDsl                        = "org.http4s"                    %% "http4s-dsl"                             % "0.23.39"
+    val http4sServer                     = "org.http4s"                    %% "http4s-server"                          % "0.23.39"
     val jacksonModule                    = "com.fasterxml.jackson.module"  %% "jackson-module-scala"                   % "2.23.0"
     val jodaTime                         = "joda-time"                      % "joda-time"                              % "2.15.1"
     val kamonCore                        = "io.kamon"                      %% "kamon-core"                             % kamonV
@@ -36,7 +36,7 @@ object Dependencies {
     val localesFullDb                    = "io.github.cquiroz"             %% "locales-full-db"                        % "1.5.4"
     val logbackClassic                   = "ch.qos.logback"                 % "logback-classic"                        % logbackV
     val logbackCore                      = "ch.qos.logback"                 % "logback-core"                           % logbackV
-    val micrometerRegistryPrometheus     = "io.micrometer"                  % "micrometer-registry-prometheus"         % "1.17.2"
+    val micrometerRegistryPrometheus     = "io.micrometer"                  % "micrometer-registry-prometheus"         % "1.17.3"
     val mockitoScala                     = "org.scalatestplus"             %% "mockito-3-4"                            % "3.2.10.0" % Test
     val openTelemetryApi                 = "io.opentelemetry"               % "opentelemetry-api"                      % openTelemetryV
     val openTelemetryExporterLoggingOtlp = "io.opentelemetry"               % "opentelemetry-exporter-logging-otlp"    % openTelemetryV
@@ -78,10 +78,10 @@ object Dependencies {
     val zioConfig                        = "dev.zio"                       %% "zio-config"                             % zioConfigV
     val zioConfigMagnolia                = "dev.zio"                       %% "zio-config-magnolia"                    % zioConfigV
     val zioInteropCats                   = "dev.zio"                       %% "zio-interop-cats"                       % "23.1.0.15"
-    val zioJson                          = "dev.zio"                       %% "zio-json"                               % "1.1.2"
+    val zioJson                          = "dev.zio"                       %% "zio-json"                               % "1.1.3"
     val zioMetricsConnectorsMicrometer   = "dev.zio"                       %% "zio-metrics-connectors-micrometer"      % "2.6.0"
     val zioOpenTelemetry                 = "dev.zio"                       %% "zio-opentelemetry"                      % "3.1.21"
-    val zioPrelude                       = "dev.zio"                       %% "zio-prelude"                            % "1.0.0-RC48"
+    val zioPrelude                       = "dev.zio"                       %% "zio-prelude"                            % "1.0.0-RC49"
     val zioStreams                       = "dev.zio"                       %% "zio-streams"                            % zioV
     val zioTest                          = "dev.zio"                       %% "zio-test"                               % zioV
     val zioTestSbt                       = "dev.zio"                       %% "zio-test-sbt"                           % zioV
