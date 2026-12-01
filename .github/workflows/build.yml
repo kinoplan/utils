@@ -24,7 +24,6 @@ jobs:
         os: [ubuntu-latest]
         scala: ["2.12", "2.13", "3"]
         platform: ["JVM", "JS"]
-        java: ["temurin:1.17.0.9"]
     runs-on: ${{ matrix.os }}
     steps:
     - name: Checkout current branch
@@ -33,10 +32,11 @@ jobs:
     - name: Cache build
       uses: coursier/cache-action@v9
 
-    - name: Install coursier
-      uses: coursier/setup-action@v3
+    - uses: actions/setup-java@v6
       with:
-        jvm: ${{ matrix.java }}
+        distribution: temurin
+        java-version: 17
+        cache: sbt
     - uses: sbt/setup-sbt@v1
 
     - name: Clean
