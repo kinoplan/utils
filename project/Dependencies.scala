@@ -66,7 +66,7 @@ object Dependencies {
     val scalatestPlay                    = "org.scalatestplus.play"        %% "scalatestplus-play"                     % "7.0.2"    % Test
     val scalatestPlay2                   = "org.scalatestplus.play"        %% "scalatestplus-play"                     % "5.1.0"    % Test
     val scalatestPlusScalacheck          = "org.scalatestplus"             %% "scalacheck-1-19"                        % "3.2.20.0" % Test
-    val sourcecode                       = "com.lihaoyi"                   %% "sourcecode"                             % "0.4.4"
+    val sourcecode                       = "com.lihaoyi"                   %% "sourcecode"                             % "0.4.6"
     val sttpSlf4jBackend                 = "com.softwaremill.sttp.client4" %% "slf4j-backend"                          % sttpV
     val tapirCore                        = "com.softwaremill.sttp.tapir"   %% "tapir-core"                             % tapirV
     val tapirServer                      = "com.softwaremill.sttp.tapir"   %% "tapir-server"                           % tapirV
