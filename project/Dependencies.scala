@@ -12,7 +12,7 @@ object Dependencies {
     val sttpV          = "4.1.5"
     val tapirV         = "1.14.2"
     val zioV           = "2.1.27"
-    val zioConfigV     = "4.1.2"
+    val zioConfigV     = "4.1.3"
   }
 
   import Versions.*
