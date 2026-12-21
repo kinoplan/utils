@@ -9,7 +9,7 @@ object Dependencies {
     val openTelemetryV = "1.69.0"
     val reactivemongoV = "1.1.0-RC22"
     val scalaJavaTimeV = "2.11.0"
-    val sttpV          = "4.1.5"
+    val sttpV          = "4.1.6"
     val tapirV         = "1.14.3"
     val zioV           = "2.1.27"
     val zioConfigV     = "4.1.3"
