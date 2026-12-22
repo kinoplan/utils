@@ -11,7 +11,7 @@ object Dependencies {
     val scalaJavaTimeV = "2.11.0"
     val sttpV          = "4.1.6"
     val tapirV         = "1.14.3"
-    val zioV           = "2.1.27"
+    val zioV           = "2.1.28"
     val zioConfigV     = "4.1.3"
   }
 
