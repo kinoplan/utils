@@ -60,7 +60,7 @@ object Dependencies {
     val scalaJavaLocales                 = "io.github.cquiroz"             %% "scala-java-locales"                     % "1.6.0"
     val scalaJavaTime                    = "io.github.cquiroz"             %% "scala-java-time"                        % scalaJavaTimeV
     val scalaJavaTimeZone                = "io.github.cquiroz"             %% "scala-java-time-tzdb"                   % scalaJavaTimeV
-    val scalaLogging                     = "com.typesafe.scala-logging"    %% "scala-logging"                          % "3.9.6"
+    val scalaLogging                     = "com.typesafe.scala-logging"    %% "scala-logging"                          % "4.0.0"
     val scalaReflect                     = "org.scala-lang"                 % "scala-reflect"
     val scalatest                        = "org.scalatest"                 %% "scalatest"                              % "3.2.20"   % Test
     val scalatestPlay                    = "org.scalatestplus.play"        %% "scalatestplus-play"                     % "7.0.2"    % Test
