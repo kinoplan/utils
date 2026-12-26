@@ -6,7 +6,7 @@ object Dependencies {
     val circeV         = "0.14.17"
     val kamonV         = "2.7.7"
     val logbackV       = "1.6.10"
-    val openTelemetryV = "1.69.0"
+    val openTelemetryV = "1.69.1"
     val reactivemongoV = "1.1.0-RC22"
     val scalaJavaTimeV = "2.11.0"
     val sttpV          = "4.1.6"
